@@ -255,10 +255,3 @@ Replication is **not implemented**. It is deferred to a planned
 [docs/SPEC.md §6](docs/SPEC.md) for the integration point). `main` is
 intentionally single-node so the core flow ships without half-finished
 cluster code on the hot path.
-
----
-
-## License
-
-This is a take-home assignment artifact; treat as private unless
-otherwise stated.
